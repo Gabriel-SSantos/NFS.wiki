@@ -242,4 +242,5 @@ Lembrando que a estamos conectados na mesma LAN, com a máquina virtual em modo 
 
 ![image](https://github.com/Gabriel-SSantos/NFS/assets/97918580/a438ef25-7a30-4fc0-afe8-568b0984994e)
 
+![image](https://github.com/Gabriel-SSantos/NFS/assets/97918580/ef7b1db3-c035-472c-bdc3-753e23569220)
 
