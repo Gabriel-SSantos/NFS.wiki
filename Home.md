@@ -222,4 +222,24 @@ Lembrando que a estamos conectados na mesma LAN, com a máquina virtual em modo 
 
 ![image](https://github.com/Gabriel-SSantos/NFS/assets/97918580/af1494be-f94e-4fdf-aae0-490221d2e632)
 
-### 
+### 100 MB
+![image](https://github.com/Gabriel-SSantos/NFS/assets/97918580/df8d7bfe-d3b0-40d8-94e2-16807bf30da0)
+
+![image](https://github.com/Gabriel-SSantos/NFS/assets/97918580/e3929db9-b50e-46af-84a4-f04517df667d)
+
+### 1GB
+![image](https://github.com/Gabriel-SSantos/NFS/assets/97918580/ead479ff-fa18-4e97-ab67-2fc9381d1d15)
+
+![image](https://github.com/Gabriel-SSantos/NFS/assets/97918580/ad153d29-1ea5-401b-8a57-5f95771c7c5e)
+
+### 5GB 
+![image](https://github.com/Gabriel-SSantos/NFS/assets/97918580/ff47d799-5a7d-4ecb-9c66-3625fa642b70)
+
+![image](https://github.com/Gabriel-SSantos/NFS/assets/97918580/2d77f0af-2e62-4ab1-84cf-670020363de9)
+
+### 10GB
+![image](https://github.com/Gabriel-SSantos/NFS/assets/97918580/3c6270dc-39bd-4037-9dbb-96934ed7619e)
+
+![image](https://github.com/Gabriel-SSantos/NFS/assets/97918580/a438ef25-7a30-4fc0-afe8-568b0984994e)
+
+
